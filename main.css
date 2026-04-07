@@ -1,0 +1,24 @@
+*, *::before, *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    background-color: red;
+     padding: 50px;
+}
+.carros {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  background-color: rgb(226, 214, 214);
+  padding: 40px;
+};
+
+.carros div {
+  background-color: #771515;
+  border: 1px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+};
